@@ -6,7 +6,7 @@ B.Sc. in Computer Science, University of Isfahan. Interested in network engineer
 
 ### Projects
 
-- **[Attendance-System](https://github.com/ErfanEtesamii/Attendance-System)**: my main project. A Telegram bot, Mini App and admin panel for attendance, leave, remote work, payroll and payslips (Node.js, Express, SQLite). Date-effective settings, default-deny roles, 3,032 tests, runs as a Windows service.
+- **[Attendance-System](https://github.com/ErfanEtesamii/Attendance-System)**: my main project. A Telegram bot, Mini App and admin panel for attendance, leave, remote work, payroll and payslips (Node.js, Express, SQLite). Date-effective settings, default-deny roles, 3,129 tests, runs as a Windows service.
 - **[Order Sync](https://github.com/ErfanEtesamii/Local-Marketplace-Order-Synchronization-Platform)**: Python service that turns orders from 5 sales channels into CRM deals, with retries, deduplication and outage alerts.
 - **[CallAnalyzer](https://github.com/ErfanEtesamii/CallAnalyzer)**: Chrome extension and FastAPI backend that scores recorded sales calls against an editable rubric, with PII masked before analysis.
 - **[Blockchain indexer](https://github.com/ErfanEtesamii/Local-Blockchain-Event-Indexing-Platform)**: Ethereum to PostgreSQL to REST API on a local Kubernetes cluster, monitored with Prometheus and Grafana. Nine real cluster issues documented.
