@@ -4,6 +4,8 @@ Technical Lead at Farazhonar. I build backend systems that a real team depends o
 
 B.Sc. in Computer Science, University of Isfahan. Interested in network engineering and secure computing.
 
+Portfolio: [erfanetesamii.github.io](https://erfanetesamii.github.io)
+
 ### Projects
 
 - **[Attendance-System](https://github.com/ErfanEtesamii/Attendance-System)**: my main project. A Telegram bot, Mini App and admin panel for attendance, leave, remote work, payroll and payslips (Node.js, Express, SQLite). Date-effective settings, default-deny roles, 3,129 tests, runs as a Windows service.
